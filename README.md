@@ -1,2 +1,2 @@
 # machine-learnin-basic-
-guess a price of building
+guess a price of cars
